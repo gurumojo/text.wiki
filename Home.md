@@ -18,5 +18,5 @@ Active Engagement
    * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
      A Student Union of Naropa group focused on building neurodivergent community
    * [gurumojo](https://ko-fi.com/gurumojo)<br />
-     Architectural projects showcasing and experimenting with digital communication
+     Software architecture projects by neurodivergents for neurodivergents
 
