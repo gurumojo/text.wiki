@@ -1,6 +1,6 @@
 
 Neuroqueer All The Things!
-==========================
+--------------------------
 
 When one endeavors to neuroqueer, they step beyond the neurodiversity paradigm
 into exploration of liberation theory and the transcendence of identity politics.
