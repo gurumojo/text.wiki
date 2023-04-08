@@ -1,2 +1,1 @@
-nihil de nobis sine nobis
--------------------------
+To contribute to this wiki, [sign in to use an existing account](https://github.com/login), or [sign up for a free github account](https://github.com/join).
