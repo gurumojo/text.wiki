@@ -14,8 +14,8 @@ communities.
 Nihil de nobis sine nobis.
 
 
-Active Engagement
------------------
+Engagement Options
+------------------
 
    * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
      A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
