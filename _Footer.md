@@ -1,1 +1,1 @@
-To contribute to this wiki, [sign in to use an existing account](https://github.com/login), or [sign up for a free github account](https://github.com/join).
+To contribute to this wiki, [sign in](https://github.com/login) to use an existing account, or [sign up](https://github.com/join) for a free github account.
