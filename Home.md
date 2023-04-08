@@ -9,7 +9,9 @@ neuroqueer as an identity in contexts where such reference is deemed necessary.
 
 Anyone reading this is encouraged to contribute your support and/or presence via
 radical acceptance and action promoting inclusive practices throughout our
-communities.  Nihil de nobis sine nobis.
+communities.
+
+Nihil de nobis sine nobis.
 
 
 Active Engagement
