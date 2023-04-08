@@ -11,7 +11,7 @@ Anyone reading this is encouraged to contribute your support and/or presence via
 radical acceptance and action promoting inclusive practices throughout our
 communities.
 
-Nihil de nobis sine nobis.
+<em>Nihil de nobis sine nobis.</em>
 
 
 Engagement Options
@@ -20,5 +20,5 @@ Engagement Options
    * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
      A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
    * [gurumojo](https://ko-fi.com/gurumojo)<br />
-     A resource for software architecture projects by neurodivergents for neurodivergents, hosted by [Ko-fi](https://ko-fi.com/about).
+     A resource for software architecture projects by neurodivergents for neurodivergents, hosted on [Ko-fi](https://ko-fi.com/about).
 
