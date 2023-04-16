@@ -15,7 +15,7 @@ Mailing List
 
  * neuroqueer@naropa.edu exchange group [
      subscription link
-     <br /><img alt="subscription to neuroqueer@naropa.edu" src="https://github.com/gurumojo/text/blob/main/neuroqueer/neuroqueer-subscription.png" width="200px" height="200px" />
+     <br /><img alt="neuroqueer@naropa.edu subscription" src="https://github.com/gurumojo/text/blob/main/neuroqueer/neuroqueer-subscription.png" width="200px" height="200px" />
    ](https://outlook.office365.com/owa/neuroqueer@naropa.edu/groupsubscription.ashx?action=join&source=MSExchange/LokiServer&guid=93e98f29-4a5e-467e-bb73-75dfff969816)
 
 Group Agreements
