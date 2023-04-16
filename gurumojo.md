@@ -7,7 +7,7 @@ Getting a bit more into the weeds, we see writing samples concurrent with early 
 
  * [collected processing](https://github.com/gurumojo/text/blob/main/neurodiversity/README.md)
 
-More recently, coordinated with nature based clinical psychology studies at [Naropa University](https://www.naropa.edu/), I am focusing on developing clinical credentials and identity:
+More recently, coordinated with nature based psychology studies at [Naropa University](https://www.naropa.edu/), I am focusing on developing clinical credentials and identity:
 
  * [clinical skills](https://github.com/gurumojo/text/blob/main/vitae/clinical.md)
 
