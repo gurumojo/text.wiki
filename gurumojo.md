@@ -3,8 +3,6 @@ Having recently sunset a software development career spanning multiple decades, 
  * [an anti cover letter](https://github.com/gurumojo/text/tree/main/vitae/README.md)
  * [technological prowess](https://github.com/gurumojo/text/blob/main/vitae/technical.md)
 
-[![Support this work on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gurumojo 'Buy a coffee?')
-
 Getting a bit more into the weeds, we see writing samples concurrent with early stages of recovery from burnout and relevant to an emerging focus on social justice activism:
 
  * [collected processing](https://github.com/gurumojo/text/blob/main/neurodiversity/README.md)
