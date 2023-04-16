@@ -10,15 +10,6 @@ Faculty Advisors
  * Anthony Gallucci
 
 
-Mailing List
-------------
-
- * neuroqueer@naropa.edu exchange group [
-     <br />subscription link
-     <br /><img alt="neuroqueer@naropa.edu subscription" src="https://github.com/gurumojo/text/blob/main/neuroqueer/neuroqueer-subscription.png" width="200px" height="200px" />
-   ](https://outlook.office365.com/owa/neuroqueer@naropa.edu/groupsubscription.ashx?action=join&source=MSExchange/LokiServer&guid=93e98f29-4a5e-467e-bb73-75dfff969816)
-
-
 Action Faction
 --------------
 
@@ -38,3 +29,11 @@ We, as a co-created student group, agree to hold these truths:
  * 
   (WIP: pending discussion and ratification)
 
+
+Mailing List
+------------
+
+ * neuroqueer@naropa.edu exchange group [
+     <br />subscription link
+     <br /><img alt="neuroqueer@naropa.edu subscription" src="https://github.com/gurumojo/text/blob/main/neuroqueer/neuroqueer-subscription.png" width="200px" height="200px" />
+   ](https://outlook.office365.com/owa/neuroqueer@naropa.edu/groupsubscription.ashx?action=join&source=MSExchange/LokiServer&guid=93e98f29-4a5e-467e-bb73-75dfff969816)
