@@ -2,8 +2,14 @@
 --------------------
 
  * Flexible schedule and meeting locations
- * Browse through options and/or [buy them a coffee](https://ko-fi.com/gurumojo)
- * Hit 'em up on [social media](https://twitter.com/thegurumojo) for discussion / feedback
+ * Browse through options and/or [
+     buy them a coffee
+     <br /><img alt="gurumojo on ko-fi.com" src="https://github.com/gurumojo/text/blob/main/neuroqueer/kofi-gurumojo.png" width="200px" height="200px" />
+   ](https://ko-fi.com/gurumojo)
+ * Engage in dialog on [
+     social media
+     <br /><img alt="tweet @thegurumojo" src="https://github.com/gurumojo/text/blob/main/neuroqueer/twitter-thegurumojo.png" width="200px" height="200px" />
+   ](https://twitter.com/thegurumojo)
 
 
 [Neuroqueer Naropa](Neuroqueer-Naropa)
