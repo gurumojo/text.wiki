@@ -12,3 +12,5 @@ More recently, coordinated with nature based psychology studies at [Naropa Unive
  * [clinical skills](https://github.com/gurumojo/text/blob/main/vitae/clinical.md)
 
 I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.  You are invited to participate in building a better future for anyone facing marginalization and othering, especially in terms of neurodivergence, queerly relating, and gender non-conformity.  Facilitation of the [Neuroqueer Naropa](Neuroqueer-Naropa) group is one way I'm currently working toward that end.  Come queer with us!
+
+[![Support this work on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gurumojo 'Buy me a coffee?')
