@@ -14,9 +14,16 @@ Mailing List
 ------------
 
  * neuroqueer@naropa.edu exchange group [
-     subscription link
+     <br />subscription link
      <br /><img alt="neuroqueer@naropa.edu subscription" src="https://github.com/gurumojo/text/blob/main/neuroqueer/neuroqueer-subscription.png" width="200px" height="200px" />
    ](https://outlook.office365.com/owa/neuroqueer@naropa.edu/groupsubscription.ashx?action=join&source=MSExchange/LokiServer&guid=93e98f29-4a5e-467e-bb73-75dfff969816)
+
+
+Action Faction
+--------------
+
+In addition to processing in community, any who find themselves holding social locations of privilege are encouraged to enlist in this sub-committee for planning, organizing, and facilitating compassionate disruption.  Anyone holding capacity for a commitment to this work beyond regularly scheduled meetings, watch this space for developments on ways to engage!
+
 
 Group Agreements
 ----------------
