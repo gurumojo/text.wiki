@@ -1,5 +1,13 @@
+[gurumojo](gurumojo)
+--------------------
+
+ * Flexible schedule and meeting locations
+ * Browse through options described on [Ko-fi](https://ko-fi.com/gurumojo)
+ * Hit us up on [social media](https://twitter.com/thegurumojo) for discussion / feedback
+
+
 [Neuroqueer Naropa](Neuroqueer-Naropa)
------------------
+--------------------------------------
 
  * Weekly on Monday @ 6-7pm
  * Hybrid attendance model by default
