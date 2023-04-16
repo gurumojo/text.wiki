@@ -17,8 +17,7 @@ communities.
 Engagement Options
 ------------------
 
-   * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
-     A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
    * [gurumojo](https://ko-fi.com/gurumojo)<br />
      A resource for software architecture projects by neurodivergents for neurodivergents, hosted on [Ko-fi](https://ko-fi.com/about).
-
+   * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
+     A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
