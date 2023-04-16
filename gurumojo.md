@@ -3,7 +3,7 @@ Having recently sunset a software development career spanning multiple decades, 
  * [an anti cover letter](https://github.com/gurumojo/text/tree/main/vitae/README.md)
  * [technological prowess](https://github.com/gurumojo/text/blob/main/vitae/technical.md)
 
-Getting a bit more into the weeds, we see writing samples relevant to emerging focus on social justice activism:
+Getting a bit more into the weeds, we see writing samples relevant to an emerging focus on social justice activism:
 
  * [collected processing](https://github.com/gurumojo/text/blob/main/neurodiversity/README.md)
 
@@ -11,4 +11,4 @@ More recently, coordinated with psychological studies at [Naropa University](htt
 
  * [clinical skills](https://github.com/gurumojo/text/blob/main/vitae/clinical.md)
 
-I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.  You are invited to join me in building a better future for anyone facing marginalization and othering, especially in terms of neurodivergence, queerly relating, and gender non-conformity.
+I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.  You are invited to join me in building a better future for anyone facing marginalization and othering, especially in terms of neurodivergence, queerly relating, and gender non-conformity.  Facilitation of the [Neuroqueer Naropa](Neuroqueer-Naropa) group is one way I'm currently working toward that end.  Come queer with us!
