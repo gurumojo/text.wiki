@@ -22,6 +22,10 @@ Engagement Options
    * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
      A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
 
+
+Digging Deeper
+--------------
+
 Having recently sunset a software development career spanning multiple decades, I left that pursuit behind with a bitter taste lingering.  Examples of the thought processes and topics that consumed me at the time are plentiful through the following links:
 
  * [an anti cover letter](https://github.com/gurumojo/text/tree/main/vitae/README.md)
