@@ -13,7 +13,7 @@ Faculty Advisors
 Action Faction
 --------------
 
-In addition to processing in community, any who find themselves holding social locations of privilege are encouraged to enlist in this sub-committee for planning, organizing, and facilitating compassionate disruption.  Anyone holding capacity for a commitment to this work beyond regularly scheduled meetings, watch this space for developments on ways to engage!
+In addition to co-creating Neuroqueer Naropa community, any who find themselves holding social locations of privilege are encouraged to enlist in this sub-committee for planning, organizing, and facilitating compassionate disruption.  Anyone holding capacity for a commitment to this work beyond regularly scheduled meetings, watch this space for developments on ways to engage!
 
 
 Group Agreements
