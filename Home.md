@@ -35,10 +35,10 @@ Getting a bit more into the weeds, we see writing samples concurrent with early 
 
  * [collected processing](https://github.com/gurumojo/text/blob/main/neurodiversity/README.md)
 
-More recently, coordinated with nature based psychology studies at [Naropa University](https://www.naropa.edu/), I am focusing on developing clinical credentials and identity:
+More recently, coordinated with nature based psychology studies at [Naropa University](https://www.naropa.edu/), I am focusing on developing clinical identity and credentials:
 
  * [clinical skills](https://github.com/gurumojo/text/blob/main/vitae/clinical.md)
 
-I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.
+I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.  Attuned to neurodivergent audiences, and capable of designing and hosting a wide array of software solutions, [gurumojo](https://ko-fi.com/gurumojo) remains an active long-term project space.
 
 You are invited to participate in building a better future for anyone facing marginalization and othering, especially in terms of neurodivergence, queerly relating, and gender non-conformity.  Facilitation of the [Neuroqueer Naropa](Neuroqueer-Naropa) group is one way I'm currently working toward that end.  Come queer with us!
