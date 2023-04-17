@@ -17,3 +17,7 @@ neuroqueer
 neurotypical
 ------------
  * the property of an individual embodying a normative neurotype
+
+nihil de nobis sine nobis
+-------------------------
+ * nothing about us without us!
