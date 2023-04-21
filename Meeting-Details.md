@@ -22,6 +22,10 @@
        <br /><img alt="Location Map QR Code" src="https://github.com/gurumojo/text/blob/main/neuroqueer/map.png" width="200px" height="200px" />
      ](https://goo.gl/maps/awWU74AiM9CK9LsGA)
    * Zoom Link: [
-       <br />Neuroqueer Naropa (Remote Access)
+       <br />Neuroqueer Action Faction
        <br /><img alt="Zoom Link QR Code" src="https://github.com/gurumojo/text/blob/main/neuroqueer/zoom.png" width="200px" height="200px" />
      ](https://naropa.zoom.us/my/neuroqueer)
+     <br /> OR <br />[
+       <br />Neuroqueer Naropa (Remote Access)
+       <br /><img alt="Zoom Link QR Code" src="https://github.com/gurumojo/text/blob/main/neuroqueer/weekly-zoom.png" width="200px" height="200px" />
+     ](https://naropa.zoom.us/j/96983533407)
