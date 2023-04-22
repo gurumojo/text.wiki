@@ -37,6 +37,7 @@ Getting a bit more into the weeds, we see writing samples concurrent with early 
 
 More recently, coordinated with nature based psychology studies at [Naropa University](https://www.naropa.edu/), I am focusing on developing clinical identity and credentials:
 
+ * [academic work](https://presentation-archive.herokuapp.com/)
  * [clinical skills](https://github.com/gurumojo/text/blob/main/vitae/clinical.md)
 
 I do not plan to accept any more roles as an employee in technology organizations, though freelance work remains applicable to my personal futures as well as in support of therapeutic service providers and activists working toward liberation in community.  Attuned to neurodivergent audiences, and capable of designing and hosting a wide array of software solutions, [gurumojo](https://ko-fi.com/gurumojo) remains an active long-term project space.
