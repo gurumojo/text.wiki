@@ -19,6 +19,8 @@ Engagement Options
 
    * [gurumojo](https://ko-fi.com/gurumojo)<br />
      A resource for software architecture projects by neurodivergents for neurodivergents, hosted on [Ko-fi](https://ko-fi.com/about).
+   * [presentation archive](https://presentation-archive.herokuapp.com/)<br />
+     A collection of papers and slides delivered while studying Transpersonal Wilderness Therapy at [Naropa University](https://www.naropa.edu/programs/graduate-academics/clinical-mental-health-counseling/).
    * [Neuroqueer Naropa](Neuroqueer-Naropa)<br />
      A group focused on building neurodivergent community, supported by the [Student Union of Naropa](https://naropa.sharepoint.com/sites/StudentUnionofNaropa).
 
