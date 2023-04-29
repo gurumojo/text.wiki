@@ -23,5 +23,6 @@ nihil de nobis sine nobis
  * nothing about us without us!
 
 
+***
 
 See also: [Terms and Definitions](https://neuroqueer.com/neurodiversity-terms-and-definitions/) on [neuroqueer.com](https://neuroqueer.com)
