@@ -42,6 +42,7 @@ We, as a co-created student group, agree to hold these truths:
 See Also:
 ---------
 
+ * [Meeting Details](./Meeting-Details)
  * [Resources](./Resources)
  * [Terminology](./Terminology)
 
