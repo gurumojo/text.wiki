@@ -25,4 +25,6 @@ nihil de nobis sine nobis
 
 ***
 
-See also: [Terms and Definitions](https://neuroqueer.com/neurodiversity-terms-and-definitions/) on [neuroqueer.com](https://neuroqueer.com)
+See also:
+ * [Terms and Definitions](https://neuroqueer.com/neurodiversity-terms-and-definitions/) on [neuroqueer.com](https://neuroqueer.com)
+ * [Autonomous Press](http://autpress.com/), an independent, worker-owned publishing house
